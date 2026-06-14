@@ -1,0 +1,9 @@
+requests
+pyttsx3
+sounddevice
+scipy
+SpeechRecognition
+pyautogui
+psutil
+ddgs
+numpy
